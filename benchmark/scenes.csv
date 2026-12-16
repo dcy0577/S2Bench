@@ -1,0 +1,129 @@
+scene,domain,reference,core22,paper_rules,contract_sha256
+3dses/bronze_S141,interior,source,0,T01 T02,f8e8c754c53925b5dba3878e8e71e6b9cb6cc79f1e9c087b715a23a3b327f272
+3dses/bronze_S142,interior,source,0,T01 T02,595e4b6bd635fcd76ceba11940fc7e8abe5697561298e69a3ddb0d9af61f10b8
+3dses/bronze_S144,interior,source,0,T01 T02,a6e23f04f3ce5c9f0f96de3da1db3b87dd526c2012c307869af0957b7a25afa9
+3dses/bronze_S146,interior,source,0,T01 T02,1333dddb856631e3622a609531831d0a7f1cf989718312f3f694898009955940
+3dses/bronze_S149,interior,source,0,T01 T02,f073c5ecd74cc72b7becb92cb021c51095de09ee65c2f34bbcfc5d19a0b81e76
+3dses/bronze_S296,interior,source,0,T01 T02,5063dd140558c549d0c485a8d10778b76ddb34e3f442f2eec6c9cb354e51c5e9
+3dses/gold_S165,interior,source,0,T01 T02,dbfa136439e2aaf8eb423e095f7a41054bfe18df45b1b904b2aa43e9ac183ced
+3dses/gold_S169,interior,source,1,T01 T02,cbe22739dc2e281011f0c9582a17a27e1bad40e901f77d5900a96536f4501808
+3dses/gold_S179,interior,source,1,T01 T02,7f5db7391e642eef67ea0801cfe07cfb19591e2e6b35314b577f2c9fd12dc1c0
+3dses/silver_S150,interior,source,0,T01 T02,b7fcdb8290f1624c2a60ddd47dae35f619eee9ee469407a6053b60c8a3cb7aa2
+3dses/silver_S153,interior,source,0,T01 T02,ad226598ebb4c442053372cc460a60792e8ce0cd10923c01c629305c0c3e8a82
+3dses/silver_S156,interior,source,0,T01 T02,b1a25b9abf43af3bb989e4f7b4c0212700a6ad7d408b2a6430370d31a36d3ffb
+3dses/silver_S158,interior,source,0,T01 T02,6e5ac4af83dd4d652146109d7a92ce01ac62f751c7eac59aea7f3c57c684ef72
+3dses/silver_S160,interior,source,0,T01 T02,020ce957ff3f155e64207ab88a023e29f4ca206c54f040505b941782d571919f
+3dses/silver_S162,interior,source,0,T01 T02,60f6d2d2b7daf428a6418df3e22408d1ae812ea6153c15aad66957638d5dffad
+3dses/silver_S166,interior,source,0,T01 T02,40c52df9db0e8235e00fd363df523dd773e6391e4c899d12e34841b16eac1419
+3dses/silver_S172,interior,source,0,T01 T02,a958af0b4b2c020a2ea9bf3d321a8556f5b53dabe64f7823189f1761a3c51d03
+3dses/silver_S173,interior,source,0,T01 T02,8dfde82ea0ec3745f66bf3b8302f00b96487ed7c00bb3f75dec7c86127120b05
+3dses/silver_S175,interior,source,0,T01 T02,819310563b7acee817d37fe64ff0b91acbff8bb13943818482772720d3f6c0c9
+3dses/silver_S176,interior,source,0,T01 T02,6ca5de82fa6e7a305a1343858b7d01d95ea73bb3184f035376f8f2754ec9a0ea
+bimnet/1px,interior,source,0,T01 T02 T03 T04 T05 T06 T07 T08 T09,731f86418a4873834c499102f46d0f2f05f99e5aeaa54f9d5a023add9fda0441
+bimnet/759,interior,source,0,T01 T02 T03 T04 T05 T07 T08 T09,eb9034fa8c294161566ff5f7b5ebd9f498f21fa8bac83c5234e49fda0e256d45
+bimnet/7y3,interior,source,0,T01 T02 T03 T04 T07 T08 T09,f8d3065e2787d6f6bd4026e178583dcebe0d84cb11605cf034f89ae792cbf629
+bimnet/7y3_1,interior,source,0,T01 T02 T03 T04 T07 T08 T09,db834ea582e24e83819ab79df504e4cc17d3334d8e3b8190a7ae7b137386bbc9
+bimnet/ac2,interior,source,0,T01 T02 T03 T04 T07 T08 T09,46260366c18ab6c9fd50e7bffc7180c380f8e0058b1fcdfc72c1cfdc7f5984b5
+bimnet/b6b,interior,source,0,T01 T02 T03 T04 T06 T07 T08 T09,baf0315dd4addd8c7528a65e5576b18bff426973f911407137094238a474427a
+bimnet/d7n,interior,source,1,T01 T02 T03 T04 T05 T06 T07 T08 T09,ee805e5b94e84333338281e89e2be6d7cf0f8e05cfe09eab76f578453ad95bd9
+bimnet/e9z,interior,source,0,T01 T02 T03 T04 T05 T07 T08 T09,3ce376631ac10984afb6cca9fd52cabdcd03dc7eb0ebf8450dfeaa1f7544aff6
+bimnet/e9z_1,interior,source,1,T01 T02 T03 T04 T07 T08 T09,be02429ccb1756205a6bf8d124d690649ec83bae85a1190ace4d0a469b8f2461
+bimnet/hxp,interior,source,0,T01 T02 T03 T04 T07 T08 T09,895926ad4c7519777bd7fd43b1ebbd2deae79a692192d15f11f6f4f6a472777f
+bimnet/i5n,interior,source,0,T01 T02 T03 T04 T07 T08 T09,a8d5ba0d1fa7c338406e1e1bba351952282e1c274a9939c0469bca49dbf22d1a
+bimnet/i5n_1,interior,source,0,T01 T02 T03 T04 T07 T08 T09,bf34a65cacffde8398ab4f8ac17c324df4bb03fce9d64162222fac82f6cd8c50
+bimnet/px4,interior,source,0,T01 T02 T03 T04 T05 T07 T08 T09,756b624716f070c7c3088287da2d491139d180da51e26a1f6de1fab855c1c6f1
+bimnet/px4_1,interior,source,0,T01 T02 T03 T04 T07 T08 T09,f9a30ebebc864e9c7b6b1140273f8041026ead227bc1e39ce41eeaa590bc0c7f
+bimnet/px4_2,interior,source,1,T01 T02 T03 T04 T07 T08 T09,4174cb400c3325bedce193794bd540aa03e4704c20cc6f071f53dc5bb7ac99f0
+bimnet/q9v,interior,source,0,T01 T02 T03 T04 T05 T06 T07 T08 T09,e726ad3213bd12c31992ec1fc4f0b69a0e7c0bbcdaec6b6690f7ac07e58f5a43
+bimnet/s9h,interior,source,0,T01 T02 T03 T04 T05 T07 T08 T09,4d67bc5a4ad28df5becfabe1fedb15f814c344a1d1d8c2e1f97ecc7eaec7a6ae
+bimnet/skl,interior,source,0,T01 T02 T03 T04 T07 T08 T09,37f3d5f2790bab60d7e0a9930dba6c1fda060d746e8d357bc0e0ad7feb4a2b0f
+bimnet/sn8,interior,source,0,T01 T02 T03 T04 T07 T08 T09,ed020ac9f81ddd31982497f279d36d6bb3af336342bef2a34df9e975465c7b86
+bimnet/st4,interior,source,0,T01 T02 T03 T04 T06 T07 T08 T09,d734ab929aa3b7240378bab091b33ff7462568cb83a7102ca2fe702fd8d50846
+bimnet/ur6,interior,source,0,T01 T02 T03 T04 T07 T08 T09,7d4dcb64f0b316f78e915462c95bdffc29599b989860744ec98f7041d1fe28c5
+bimnet/vt2,interior,source,0,T01 T02 T03 T04 T07 T08 T09,001c62e8016df4a196aa80daf3834580aec1ed490eacf030bba157e7e1c9b2c7
+bimnet/vt2_1,interior,source,0,T01 T02 T03 T04 T06 T07 T08 T09,e20e8bbb2565a283c4b6f28718d01cce69612c8db0dcb4f5cd7db4349b6e1e53
+bimnet/vvo,interior,source,0,T01 T02 T03 T04 T05 T06 T07 T08 T09,0273ef0ed4a20f8f33ef05bab814d3c93cdb1f397581f66b84fac66e9853824f
+bimnet/zsn,interior,source,0,T01 T02 T03 T04 T07 T08 T09,33ea5a3d4c81a895c9c6b9ae8bc4e3f57a0477127bdfa2606341e4a4f77377b7
+cras_lab/craslab,interior,source,1,T01 T02 T03 T04 T07 T08 T09,52403f2e8e746899113a7a21b71a11fd46886bfb252a842ae99795350beaa2af
+dekh/DeKH_A_1st_floor,interior,source,0,T01 T02 T03 T07 T08 T09,d297643813626fcecad6ad4dfb88218e6dde26169c0fbb9a069ece89b0b80ab5
+dekh/DeKH_A_2nd_floor,interior,source,0,T01 T02 T03 T07 T08 T09,2dada23140f409be59ae4f51b91bc7b8a21f361ec6dca7c39b4bb87c0928112b
+dekh/DeKH_B_ICU,interior,source,0,T01 T02 T03 T07 T08 T09,8277f34950d7bf5c3f9a3f5e58a6fbdd098a88312c9c4ab04f9becef5dc469d7
+dekh/DeKH_C_surgery,interior,source,1,T01 T02 T03 T07 T08 T09,9a7b1e4dcce01bd5a2f5314741ff877c9e9be49dbde8efb72fe24453c3b8df05
+heritage_arch/2_OSA,heritage,expert,1,T01 T02 T03 T04 T06 T07 T08 T09,871b19ea4167b09aa42dc7b4f8d8dd131d6acb11854f8fcbcdf6bcee0eafda63
+heritage_arch/3_SS,heritage,expert,1,T01 T02 T03 T06 T07 T08 T09,27be89678d25989395884478fbb42502bb816d34b862ab41002fe96fb6f0527c
+heritage_arch/4_CG,heritage,expert,0,T01 T02 T03 T06 T07 T08 T09,27b35519778acef98650903cf40098f3a0eaa5870831f3f37889ffd7997e5a9e
+heritage_arch/5_CB,heritage,expert,0,T01 T02 T03 T04 T06 T07 T08 T09,9419aab9f2b492448654adac3dcb79b4456654abf2b3237acb9816cb5f514d0f
+japan_rc_bridges/Bridge_1,bridge,expert,0,T01 T02 T03 T05 T07 T08,4f5c91abd8eb1da284d0ba5859ea9a7796931f9dedc859e95be99e42141d23d6
+japan_rc_bridges/Bridge_2,bridge,expert,0,T01 T02 T03 T05 T07 T08,ee4b56c8e55798f2f52d3f1e604ddcc793235c1c0b251451fa1f1b7d9713437b
+japan_rc_bridges/Bridge_3,bridge,expert,0,T01 T02 T03 T05 T07 T08,bdd06af9e050d0bac280962928b653ba8c985d11d71f8290384a268024e36ac0
+japan_rc_bridges/Bridge_4,bridge,expert,0,T01 T02 T03 T05 T07 T08,97d5d5c15fe7437c7d572d99bc90c94e179e4918af5441c4437a392c78e5232a
+japan_rc_bridges/Bridge_5,bridge,expert,0,T01 T02 T03 T05 T07 T08,3e9765d361690056932826c64f45269eb1965476276054e867824016cd9ffc3c
+japan_rc_bridges/Bridge_6,bridge,expert,1,T01 T02 T03 T05 T07 T08,dd6ac25d32769166ada62408329a5703741fe5307fc1cd92faadd9eb55a53b65
+japan_rc_bridges/Bridge_7,bridge,expert,0,T01 T02 T03 T05 T07 T08,4d7d081d8f35f885a8c89eb03dad92009d4a17dc03ed0830d4e2fdec7e5b652e
+japan_rc_bridges/Bridge_9,bridge,expert,1,T01 T02 T03 T05 T07 T08,647f3e26b5b36ced56127da52c5a8f8f8140dda709e3c76ae7467eb28fa7ebf9
+livingbim/L1_C106,interior,source,0,T01 T02 T03 T06 T07 T08 T09,a78b68c41781907d1fcdd016161bf4eed913ac95f2b8c91813e6b84f17ef8ebc
+livingbim/L1_CR102,interior,source,0,T01 T02 T03 T06 T07 T08 T09,a96a689a085e876043bbb77c79d454a970c3581e23405e1b2b68a6006e5729fd
+livingbim/L1_HW,interior,source,0,T01 T02 T03 T06 T07 T08 T09,df56202db5798454d428d193ea25acce999178d31a4e6118ed6b823889a73bc3
+livingbim/L2_C102,interior,source,0,T01 T02 T03 T06 T07 T08 T09,aa156d931c0e0cb3360606d8d4931475228b1841b01da09be0f177218a3d03b4
+livingbim/L2_HW,interior,source,1,T01 T02 T03 T06 T07 T08 T09,44e1b8d70a67e7740b3bf252522de7c19b2e737bc90bd04ba8526da8bb7fc1b2
+livingbim/L3_C102,interior,source,0,T01 T02 T03 T06 T07 T08 T09,0c7343cc8caf9b80633e98889c08fc26197f91f1b267c088c097d23ccd8f3dec
+livingbim/L3_C110,interior,source,1,T01 T02 T03 T06 T07 T08 T09,61e9a7c340d1007e310132e73dc73933ef7d1f176cd05f5c93f0641f10493321
+livingbim/L3_HW,interior,source,0,T01 T02 T03 T06 T07 T08 T09,d07dabcf595b5cfc97fa7562611633e5267915bc284acc94881f2871ede77052
+rohbau3d/site_00_scene_00008,interior,expert,0,T01 T02 T03 T07 T08 T09,b55f7ee9a4dda9d5efe6149b06e8f11bed0155ed48c0c7a4468304395c08ccc1
+rohbau3d/site_02_scene_02009,interior,expert,1,T01 T02 T03 T04 T07 T08 T09,4501947b4718102264eb636b184a5598100e19aa90195df8fb3da56199f66986
+rohbau3d/site_03_scene_03014,interior,expert,0,T01 T02 T03 T05 T06 T07 T08 T09,71e77bd7cf4660eccebdb8748ca09816e2e8ef9e4506f4841b1dfcc242a8a95c
+rohbau3d/site_07_scene_07003,interior,expert,0,T01 T02 T03 T04 T05 T06 T07 T08 T09,6f7a0a422d25ffe17848e39242e02002c78cbaf05cc6801f2dd84d079c98026c
+rohbau3d/site_08_scene_08043,interior,expert,0,T01 T02 T03 T05 T06 T07 T08 T09,71cc6419dc079b7d0a8fea2b48e1e67b99051d432a53df7a7f633663a92e9501
+rohbau3d/site_11_scene_11018,interior,expert,0,T01 T02 T03 T04 T05 T06 T07 T08 T09,e9dcca334af39146b9bb0798377cf4f566a031f8b86f27bed7cf77ad35b4052f
+s3dis/area_1,interior,expert,0,T01 T02 T03 T04 T05 T06 T07 T08 T09,c2305f8fa4f5a1de40c0ffcd31ab8daa0ec2d107ace1ae95fbcce33b4cc333d6
+s3dis/area_3,interior,expert,1,T01 T02 T03 T04 T05 T06 T07 T08 T09,63235d9407aaa48dddbc81a1ff19815815b229d0dcdf5636711621fc35b6de1e
+semantic_bridge/bridge_10_cb_faro,bridge,expert,0,T01 T02 T06 T07 T08,a3a384dddf9dbba3f67610cf68fa8cae6102e1a81ef60cd05f73850653f98ca5
+semantic_bridge/bridge_12_fr_blk,bridge,expert,0,T01 T02 T07 T08,5fb2362357f0d9db0f10448a09b59a94a7cc104eb78d634577705f989a033b52
+semantic_bridge/bridge_13_fr_blk,bridge,expert,0,T01 T02 T07 T08,1b030f6d4e08ae8d28c6d6c08f8fbc47cf7ed1fda0bcb123bc154bf008228424
+semantic_bridge/bridge_13_fr_rtc,bridge,expert,0,T01 T02 T07 T08,529947aee55c76986152f1959b85f899a1e23b719d2f9b15f42e66c4b57cbeed
+semantic_bridge/bridge_14_fr_rtc,bridge,expert,0,T01 T02 T07 T08,eeb802f7c4bf1d4e15ec643a4eb1781fa7e26b89661c51a3683c41b4f3f3d053
+semantic_bridge/bridge_15_fr_rtc,bridge,expert,0,T01 T02 T07 T08,8b9780433059fafef44b2637c28cca9a433c08ae3f8d7d7d173eea824579078f
+semantic_bridge/bridge_16_fr_blk,bridge,expert,0,T01 T02 T07 T08,4946a942999ed35e02df07533e722aaad2b03f996ac0ced21efafb1b7ece53ea
+semantic_bridge/bridge_16_fr_rtc,bridge,expert,0,T01 T02 T07 T08,5763b7cf902e172adde5d7d2ad329336a6cf226407e87de2bda65be524267e21
+semantic_bridge/bridge_17_fr_blk,bridge,expert,0,T01 T02 T06 T07 T08,0e1842023d1c6c5fa3399a1e109e039a75a5d0235dd166f6e5a173fe68220dbd
+semantic_bridge/bridge_17_fr_rtc,bridge,expert,0,T01 T02 T06 T07 T08,ca87835e08aafb2e67236756581d1418c30d8427fbe7d440eee502a3cdcd313e
+semantic_bridge/bridge_18_fr_blk,bridge,expert,1,T01 T02 T06 T07 T08,93d9296f7d4e2a2ea78272c017053bbe4bd74d773f9793901f048451295b391b
+semantic_bridge/bridge_18_fr_rtc,bridge,expert,1,T01 T02 T06 T07 T08,29a82e5efba40ee77da5db0575643f671f9ac77cfd96f8807175fd0a170b1726
+semantic_bridge/bridge_19_fr_rtc,bridge,expert,0,T01 T02 T06 T07 T08,2ace431e1ef24f1be799a8a4b4767f1357744743f338b333001355f81bf8a576
+semantic_bridge/bridge_1_cb_faro,bridge,expert,0,T01 T02 T06 T07 T08,c06250e812a7763e8e3d9e4d417c39e9538690429494fde38194a78e656609f2
+semantic_bridge/bridge_20_fr_rtc,bridge,expert,0,T01 T02 T06 T07 T08,81c53b9be080dc2952fca08fb113c3ff446d75fb9c58c49bdd2959e62f906a6a
+semantic_bridge/bridge_3_cb_faro,bridge,expert,0,T01 T02 T06 T07 T08,e5d0b472792f532293ff4fb9fdac50c80eb14e5490bd2ca7caac6f555f0ca32e
+semantic_bridge/bridge_4_cb_faro,bridge,expert,0,T01 T02 T06 T07 T08,856fb75e96d820b1feb6549fb236ed9bcb06f448f0a3923f1f5cb8b30d567a36
+semantic_bridge/bridge_5_cb_faro,bridge,expert,0,T01 T02 T06 T07 T08,2ca908cae801656d5c2c244866ed085911a659b5a640794b3abc2ef76137d950
+semantic_bridge/bridge_6_cb_faro,bridge,expert,0,T01 T02 T06 T07 T08,d1b8fa483c15676d060bce52897f1f2840ca76ac8fba9fbac18c2d1bb065319a
+semantic_bridge/bridge_8_cb_faro,bridge,expert,0,T01 T02 T06 T07 T08,728e496306f7e429f4fad6a0db3d25e40962f66398f0cb5cbd06958f09d4c903
+stsd/horse-1-2_3,tunnel,expert,0,T01 T02 T03,867418baba275de912cbbca24ffba3b713bb0da0b9ee1d3e819106418f95282a
+stsd/horse-1-3_2,tunnel,expert,0,T01 T02 T03 T09,542cabacc62d03545e177879a6acb05b8b4602e1afc764bad4de95addc9b8790
+stsd/horse-1-3_5,tunnel,expert,0,T01 T02 T03 T09,4d38044bd2486ff554d91372228d03716f89052e0b38d7bc37242fdd2bb21890
+stsd/horse-1-5_4,tunnel,expert,0,T01 T02 T03 T09,4e47f494a21951e4d5adae0b1845cfefbd43f098a6d3277b6de99c3b0a3c5b67
+stsd/horse-1-6_2,tunnel,expert,1,T01 T02 T03 T09,8ce4fcdb6021bb5ee377848f83ccd86fc0055cca1e55745400d4ec9a0b9a7988
+stsd/rec-1-13_4,tunnel,expert,0,T01 T02 T03 T09,d2c20330b32e6ad526500e45b35daf15f2012b54413bae440c7285986db13756
+stsd/rec-1-15_3,tunnel,expert,0,T01 T02 T03 T09,c2ca73a99ef73182c9ffeb29aea083d3968e4444be6025020d89bf00a1e8c3b9
+stsd/rec-1-26_1,tunnel,expert,0,T01 T02 T03 T09,39a9636157b89df9067d2ca4654acb6584cb3d44a7e714cfa51da313505ed90d
+stsd/round-1-12_4,tunnel,expert,0,T01 T02 T03 T09,7bde350faf03cf9873564a542bc7e1c37377226e4f21ec5e4217ff30a910fc44
+stsd/round-1-24_2,tunnel,expert,0,T01 T02 T03 T09,e6e89f006310d523ce46cb4efd9a0ad9be991badea3a4d13fbad40c0fd8fdb87
+tum_facade/DEBY_LOD2_4906981,facade,source,1,T01 T09,4eb1b23484a7de576393bdb3d114753c2ecafa8830b66cac30c8554c5b41a5f1
+tum_facade/DEBY_LOD2_4959322,facade,source,0,T01 T09,aa4b30e32fa21359267e2adcd6a36b2e3bd50f9dbc30b1005ee6913f1c994a60
+tum_facade/DEBY_LOD2_4959323,facade,source,0,T01 T09,6bc8a137c403440cfa41d02a2cff234e88f7af477d22dd6a116a8554f64b6ba4
+tum_facade/DEBY_LOD2_4959457,facade,source,0,T01 T09,791324408da491bb67dd9df7e2abdb96ff5d2be85fac085b977455b7a34f1b91
+tum_facade/DEBY_LOD2_4959458,facade,source,0,T01 T09,fbed06fa74d4ecb363125234771a76e900d0cc077c4ee7697bc80f5e8da16f3d
+tum_facade/DEBY_LOD2_4959460,facade,source,0,T01 T09,018c6d4c3b901d0b2273869ec0046a4a9e7cbd53ebb1085b9175e06bd72750dc
+tum_facade/DEBY_LOD2_4959462,facade,source,1,T01 T09,bd9449a5a5215d237612afb084cc384dee6a9e1fab08b273c7a635b0a620022a
+ugd/ugd1_area1,interior,expert,0,T01 T02 T03 T04 T06 T07 T08,2a6d746b5333f7c7785da53289c710a65d8e6179faa22d61dd524ef3f71f2772
+ugd/ugd1_area2,interior,expert,0,T01 T02 T03 T04 T06 T07 T08,1ee7ad6f122828f52f79f6657306167fc39554102014c8e8b1e65eb80eb359e9
+ugd/ugd1_area3,interior,expert,0,T01 T02 T03 T04 T06 T07 T08 T09,a8ddc4db0c81191ffc256987a072a422120f265264a0bc8c3d6e8776ed449185
+ugd/ugd1_area4,interior,expert,0,T01 T02 T03 T06 T07 T08 T09,5e9215ed025d86e8392fcad8d93b9ded60a4e87246fd654c66a531b63a679177
+ugd/ugd1_area5,interior,expert,1,T01 T02 T03 T04 T06 T07 T08 T09,cf691984306818ee6c37e86908086a888f10cbc6c80a78d03c67f8464fe7ea9b
+ugd/ugd2_area1,interior,expert,1,T01 T02 T03 T04 T06 T07 T08,a291041b1bd2b9fc96896aa5b1385eea4f7bbaf6577621938cbc80f8e7c7555a
+ugd/ugd2_area2,interior,expert,0,T01 T02 T03 T04 T06 T07 T08,c91ef594590a12f03ab8e153ccb32f602248368b7810583ec42d57fd1b6a0a81
+weilheim/ammerweilheim,bridge,expert,0,T01 T02 T06 T07 T08,78341291f6c7a11d0cc6b9a6af96c37b7c48561ceae3d2e04dbe61007c7dd1a1
+weilheim/magnetsried,bridge,expert,0,T01 T02 T07 T08,9310d264adf5740d9f4079ee3cf843c3632d9b1c795195507556f34b90dc990a
+weilheim/oderding,bridge,expert,0,T01 T02 T06 T07 T08,d46099de9e3935726710045430124efe44518b0ff587813e9576eb0489f3ee3b
+weilheim/peissenberg,bridge,expert,0,T01 T02 T07 T08,ffd9a8e238dca517406ab4b869a28122847a310fd1905b8dced330da93b0ff38
+weilheim/rosslech,bridge,expert,0,T01 T02 T03 T08,9f32e6a288e56248851428dbc96a9b7dd1fe7f62f6aca2a8b056daa4b273e399
+weilheim/selhamer,bridge,expert,0,T01 T02 T07 T08,2fad7b0caa5b6dee456c7be907c2b56ff6df1c2db9d184006da75d19852c8843

@@ -1,0 +1,11 @@
+# Python 3.10. Versions used for the paper's geometry and evaluation routines.
+numpy==2.2.6
+scipy==1.15.3
+open3d==0.20.0
+shapely==2.1.2
+ifcopenshell==0.8.4.post1
+rhino3dm==8.35.0
+laspy==2.6.1
+lazrs==0.7.0
+pandas==2.2.3
+matplotlib==3.9.2
